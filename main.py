@@ -1,10 +1,10 @@
 import os
 
-ENTRY = "Formula: [Name] — [peer] got [result] fixing [shared step]. Want the 2-minute breakdown? Example: Maya — Acme cut checkout drop-off 18% by moving shipping earlier. Want the 2-minute breakdown?"
+ENTRY = "Formula: [Name], how [peer] raised [metric] [number] in [weeks] — want a 3-line summary? Example: Priya, how Loopwork raised trial-to-paid 31% in 6 weeks — want a 3-line summary?"
 
 
 def main():
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    output_dir = os.environ["MAKEFUN_OUTPUT_DIR"]
     os.makedirs(output_dir, exist_ok=True)
     with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
         f.write(ENTRY)
