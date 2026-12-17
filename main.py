@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Formula: [Name], your [page] loses [number] of [audience] at [step] — want the [time] fix? Example: Maya, your checkout loses 31% of buyers at shipping — want the 2-minute fix?"
+ENTRY = "Formula: [Name] — [peer] got [result] fixing [shared step]. Want the 2-minute breakdown? Example: Maya — Acme cut checkout drop-off 18% by moving shipping earlier. Want the 2-minute breakdown?"
 
 
 def main():
